@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, Heart, Eye, Flame, Users, Candle } from 'lucide-react';
+import { Sparkles, Heart, Eye, Flame, Users, Flame as Candle } from 'lucide-react';
 import './Services.css';
 
 const servicesData = [
