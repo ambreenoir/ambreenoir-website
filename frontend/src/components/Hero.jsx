@@ -30,7 +30,7 @@ const Hero = () => {
         <div className="hero-text-container">
           <div className="hero-subtitle sans-body">
             <Sparkles size={16} className="inline-icon" />
-            Ordained Prophetess & Empath
+            Intuitive Guide & Energy Reader
           </div>
           
           <h1 className="hero-title serif-heading">
@@ -38,12 +38,12 @@ const Hero = () => {
           </h1>
           
           <div className="hero-tagline serif-heading">
-            Divine Energy. Feminine Power. Spiritual Alignment.
+            Energy. Clarity. Feminine Confidence.
           </div>
           
           <p className="hero-description sans-body">
-            Step into a sacred space where intuitive wisdom meets divine healing. 
-            Reconnect with your inner peace, awaken your confidence, and align with your true energy.
+            Welcome to a peaceful space where intuition meets healing. 
+            I'm here to help you reconnect with your inner balance, find clarity, and embrace your true energy.
           </p>
           
           <div className="hero-buttons">
