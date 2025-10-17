@@ -14,12 +14,12 @@ const CallToAction = () => {
           </div>
 
           <h2 className="cta-title serif-heading">
-            Your First Divine Insight Question Is Free
+            Your First Question Is Free
           </h2>
           
           <p className="cta-description sans-body">
-            Take the first step toward clarity and spiritual alignment. 
-            Ask your question and receive divine guidance — no commitment required.
+            Take the first step toward clarity and peace. 
+            Ask your question and receive intuitive guidance — no strings attached.
           </p>
 
           <a 
@@ -29,12 +29,12 @@ const CallToAction = () => {
             className="cta-button"
           >
             <Sparkles size={20} />
-            Ask Your First Divine Insight — Free
+            Ask Your First Question — Free
             <Send size={18} />
           </a>
 
           <p className="cta-note sans-body">
-            Connect instantly via Telegram for your complimentary reading
+            Connect instantly via Telegram for your free reading
           </p>
         </div>
       </div>
