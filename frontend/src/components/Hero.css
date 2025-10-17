@@ -216,11 +216,22 @@
 
 .image-glow {
   position: absolute;
-  width: 120%;
-  height: 120%;
-  background: radial-gradient(circle, rgba(201, 168, 130, 0.18) 0%, transparent 70%);
-  filter: blur(40px);
-  animation: pulse 4s ease-in-out infinite;
+  width: 130%;
+  height: 130%;
+  background: 
+    radial-gradient(circle, rgba(255, 200, 120, 0.25) 0%, transparent 50%),
+    radial-gradient(circle, rgba(240, 180, 100, 0.15) 0%, transparent 70%);
+  filter: blur(50px);
+  animation: pulse 4s ease-in-out infinite, shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0%, 100% {
+    filter: blur(50px) brightness(1);
+  }
+  50% {
+    filter: blur(45px) brightness(1.1);
+  }
 }
 
 @keyframes pulse {
