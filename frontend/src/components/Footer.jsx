@@ -13,11 +13,11 @@ const Footer = () => {
           <div className="footer-brand">
             <h3 className="footer-logo serif-heading">AmbreéNoir</h3>
             <p className="footer-tagline sans-body">
-              Divine Energy. Feminine Power. Spiritual Alignment.
+              Energy. Clarity. Feminine Confidence.
             </p>
             <p className="footer-description sans-body">
-              Ordained prophetess and empath guiding souls to inner peace, 
-              divine confidence, and true spiritual alignment.
+              Intuitive guide and energy reader helping you find inner peace, 
+              personal clarity, and true balance.
             </p>
           </div>
 
