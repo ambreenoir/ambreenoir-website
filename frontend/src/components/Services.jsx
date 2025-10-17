@@ -7,7 +7,7 @@ const servicesData = [
     id: 1,
     title: 'Energy Balance Reading',
     price: '$45',
-    description: 'Reconnect with your energy flow and release what's holding you back.',
+    description: 'Reconnect with your energy flow and release what is holding you back.',
     icon: Sparkles,
     color: 'rose'
   },
