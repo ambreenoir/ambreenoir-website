@@ -31,7 +31,7 @@ const servicesData = [
     id: 4,
     title: 'Confidence & Empowerment',
     price: '$75',
-    description: 'Step into your power and embrace who you're meant to be.',
+    description: 'Step into your power and embrace who you are meant to be.',
     icon: Flame,
     color: 'rose'
   },
