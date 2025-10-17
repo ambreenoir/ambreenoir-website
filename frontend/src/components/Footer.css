@@ -91,7 +91,7 @@
 }
 
 .footer-link:hover {
-  color: var(--candlelit-gold);
+  color: var(--muted-gold);
   transform: translateX(5px);
 }
 
@@ -116,13 +116,14 @@
 }
 
 .contact-item:hover {
-  color: var(--candlelit-gold);
+  color: var(--muted-gold);
   transform: translateX(5px);
 }
 
 .contact-item svg {
   flex-shrink: 0;
-  color: var(--rose-gold);
+  color: var(--warm-gold);
+  opacity: 0.9;
 }
 
 /* Footer Bottom */
