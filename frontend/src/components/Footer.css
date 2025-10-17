@@ -1,7 +1,7 @@
 .footer-section {
   background: linear-gradient(to bottom,
-    var(--deep-rose) 0%,
-    #7a5555 100%
+    var(--deep-mauve) 0%,
+    #7a6865 100%
   );
   color: white;
   padding: 80px 20px 40px;
@@ -16,7 +16,7 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: radial-gradient(circle at 30% 50%, rgba(232, 198, 143, 0.1) 0%, transparent 60%);
+  background: radial-gradient(circle at 30% 50%, rgba(201, 168, 130, 0.08) 0%, transparent 60%);
   pointer-events: none;
 }
 
