@@ -99,20 +99,20 @@
   align-items: center;
   gap: 12px;
   padding: 20px 48px;
-  background: linear-gradient(135deg, var(--rose-gold) 0%, var(--candlelit-gold) 100%);
+  background: linear-gradient(135deg, var(--warm-gold) 0%, var(--muted-gold) 100%);
   color: white;
   text-decoration: none;
   border-radius: 50px;
   font-size: 16px;
   font-weight: 600;
-  box-shadow: 0 8px 30px rgba(212, 165, 116, 0.4);
+  box-shadow: 0 8px 30px rgba(201, 168, 130, 0.3);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
 }
 
 .cta-button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 40px rgba(212, 165, 116, 0.5);
+  box-shadow: 0 12px 40px rgba(201, 168, 130, 0.4);
 }
 
 .cta-note {
