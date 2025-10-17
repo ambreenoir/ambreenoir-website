@@ -119,7 +119,7 @@ const ContactForm = () => {
               value={formData.message}
               onChange={handleChange}
               className="form-textarea"
-              placeholder="Share what brings you here today and what you hope to gain from our session..."
+              placeholder="Share what brings you here and what you're hoping to explore together..."
               rows="5"
               required
             ></textarea>
