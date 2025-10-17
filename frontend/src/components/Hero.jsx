@@ -52,7 +52,7 @@ const Hero = () => {
             </a>
             <a href="https://t.me/AmbreeNoir" target="_blank" rel="noopener noreferrer" className="btn-secondary">
               <Sparkles size={18} />
-              Ask Your First Divine Insight — Free
+              Ask Your First Question — Free
             </a>
           </div>
         </div>
