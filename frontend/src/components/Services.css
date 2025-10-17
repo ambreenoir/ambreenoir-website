@@ -96,18 +96,18 @@
 }
 
 .service-rose .service-icon-wrapper {
-  background: linear-gradient(135deg, rgba(244, 201, 198, 0.3), rgba(244, 201, 198, 0.5));
-  color: var(--rose-gold);
+  background: linear-gradient(135deg, rgba(212, 181, 168, 0.3), rgba(212, 181, 168, 0.5));
+  color: var(--warm-gold);
 }
 
 .service-gold .service-icon-wrapper {
-  background: linear-gradient(135deg, rgba(232, 198, 143, 0.3), rgba(232, 198, 143, 0.5));
-  color: var(--candlelit-gold);
+  background: linear-gradient(135deg, rgba(201, 168, 130, 0.3), rgba(201, 168, 130, 0.5));
+  color: var(--muted-gold);
 }
 
 .service-blush .service-icon-wrapper {
-  background: linear-gradient(135deg, rgba(252, 232, 230, 0.5), rgba(244, 201, 198, 0.4));
-  color: var(--blush-pink);
+  background: linear-gradient(135deg, rgba(232, 221, 209, 0.5), rgba(212, 181, 168, 0.4));
+  color: var(--blush-rose);
 }
 
 /* Service Content */
