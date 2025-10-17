@@ -1,0 +1,27 @@
+📦 AmbreéNoir Website - Production Build Files
+
+📁 frontend/build/ (This is what you upload to GitHub)
+├── index.html (Main page - 1.5KB)
+├── asset-manifest.json (Build manifest)
+├── 📁 static/
+│   ├── 📁 css/
+│   │   ├── main.c1f06839.css (14KB - All styles, animations, fairy lights)
+│   │   └── main.c1f06839.css.map (Source map)
+│   └── 📁 js/
+│       ├── main.e484c2e2.js (91KB - All functionality, optimized)
+│       ├── main.e484c2e2.js.map (Source map)
+│       └── main.e484c2e2.js.LICENSE.txt (Open source licenses)
+
+✨ Everything Included:
+- 🎨 All custom CSS (muted colors, candlelight effects)
+- 🕯️ Fairy lights animation across ceiling
+- 🏠 3D room background with depth
+- 📝 All 6 service offerings
+- 📧 Contact form (displays toast notification)
+- 🖼️ Hero image, About image (embedded)
+- 📱 Fully responsive mobile design
+- ✨ All hover effects and transitions
+
+Total Build Size: ~106KB (very fast loading!)
+
+🚀 Ready for GitHub Pages deployment!
