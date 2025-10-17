@@ -48,7 +48,7 @@ const servicesData = [
     title: 'Intention Setting Session',
     price: '$50',
     description: 'Focused energy work to manifest your goals and desires.',
-    icon: Candle,
+    icon: Flame,
     color: 'blush'
   }
 ];
