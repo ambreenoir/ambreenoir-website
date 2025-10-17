@@ -44,11 +44,11 @@ const ContactForm = () => {
             Book a Session
           </div>
           <h2 className="section-title serif-heading">
-            Begin Your Spiritual Journey
+            Start Your Journey
           </h2>
           <p className="contact-subtitle sans-body">
-            Fill out the form below to inquire about a reading or energy session. 
-            I'll personally respond to guide you on your path.
+            Fill out the form below to inquire about a reading or session. 
+            I'll personally reach out to help guide you forward.
           </p>
         </div>
 
