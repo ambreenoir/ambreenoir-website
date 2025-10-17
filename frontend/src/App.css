@@ -77,24 +77,37 @@ body {
   }
 }
 
-/* Layered candle glow atmosphere */
+/* Fairy light strings across ceiling */
 .App::before {
   content: '';
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  bottom: 0;
+  height: 120px;
   background: 
-    /* Primary candle glow sources */
-    radial-gradient(ellipse 800px 600px at 20% 30%, rgba(255, 200, 120, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse 700px 500px at 80% 65%, rgba(245, 185, 105, 0.12) 0%, transparent 45%),
-    radial-gradient(ellipse 600px 400px at 50% 85%, rgba(235, 175, 95, 0.10) 0%, transparent 40%),
-    /* Ambient warmth */
-    radial-gradient(circle at 15% 15%, rgba(255, 210, 140, 0.08) 0%, transparent 30%),
-    radial-gradient(circle at 85% 20%, rgba(245, 195, 125, 0.06) 0%, transparent 25%);
+    /* Fairy light glow orbs along strings */
+    radial-gradient(circle 8px at 8% 40px, rgba(255, 230, 180, 0.9) 0%, rgba(255, 210, 140, 0.4) 8px, transparent 10px),
+    radial-gradient(circle 6px at 15% 55px, rgba(255, 220, 160, 0.85) 0%, rgba(245, 200, 130, 0.3) 6px, transparent 8px),
+    radial-gradient(circle 7px at 22% 35px, rgba(255, 235, 190, 0.9) 0%, rgba(255, 215, 145, 0.35) 7px, transparent 9px),
+    radial-gradient(circle 8px at 30% 60px, rgba(255, 225, 170, 0.9) 0%, rgba(250, 205, 135, 0.4) 8px, transparent 10px),
+    radial-gradient(circle 6px at 38% 40px, rgba(255, 230, 180, 0.85) 0%, rgba(245, 200, 130, 0.3) 6px, transparent 8px),
+    radial-gradient(circle 7px at 46% 55px, rgba(255, 220, 160, 0.9) 0%, rgba(255, 210, 140, 0.35) 7px, transparent 9px),
+    radial-gradient(circle 8px at 54% 35px, rgba(255, 235, 190, 0.9) 0%, rgba(250, 205, 135, 0.4) 8px, transparent 10px),
+    radial-gradient(circle 6px at 62% 60px, rgba(255, 225, 170, 0.85) 0%, rgba(245, 195, 125, 0.3) 6px, transparent 8px),
+    radial-gradient(circle 7px at 70% 40px, rgba(255, 230, 180, 0.9) 0%, rgba(255, 215, 145, 0.35) 7px, transparent 9px),
+    radial-gradient(circle 8px at 78% 55px, rgba(255, 220, 160, 0.9) 0%, rgba(250, 205, 135, 0.4) 8px, transparent 10px),
+    radial-gradient(circle 6px at 85% 35px, rgba(255, 235, 190, 0.85) 0%, rgba(245, 200, 130, 0.3) 6px, transparent 8px),
+    radial-gradient(circle 7px at 92% 60px, rgba(255, 225, 170, 0.9) 0%, rgba(255, 210, 140, 0.35) 7px, transparent 9px),
+    /* Light strings/wires */
+    linear-gradient(90deg, 
+      transparent 0%, 
+      rgba(180, 150, 120, 0.15) 2%, 
+      rgba(180, 150, 120, 0.15) 98%, 
+      transparent 100%
+    );
   pointer-events: none;
-  animation: candleBreath 5s ease-in-out infinite;
+  animation: fairyLightTwinkle 3s ease-in-out infinite;
   z-index: 1;
 }
 
