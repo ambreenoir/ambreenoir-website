@@ -56,8 +56,8 @@ const About = () => {
                 <Heart size={24} />
               </div>
               <div>
-                <h4 className="serif-heading">Empath & Intuitive</h4>
-                <p className="sans-body">Deeply attuned to energy and emotion</p>
+                <h4 className="serif-heading">Intuitive & Empathic</h4>
+                <p className="sans-body">Deeply connected to energy and emotion</p>
               </div>
             </div>
 
@@ -66,8 +66,8 @@ const About = () => {
                 <Crown size={24} />
               </div>
               <div>
-                <h4 className="serif-heading">Ordained Prophetess</h4>
-                <p className="sans-body">Channeling divine messages and guidance</p>
+                <h4 className="serif-heading">Guided Reader</h4>
+                <p className="sans-body">Offering insight and gentle direction</p>
               </div>
             </div>
 
@@ -76,8 +76,8 @@ const About = () => {
                 <Sparkles size={24} />
               </div>
               <div>
-                <h4 className="serif-heading">Divine Feminine Healer</h4>
-                <p className="sans-body">Activating your sacred power and alignment</p>
+                <h4 className="serif-heading">Energy Healer</h4>
+                <p className="sans-body">Helping you reconnect with your power</p>
               </div>
             </div>
           </div>
