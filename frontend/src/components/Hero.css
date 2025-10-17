@@ -115,9 +115,9 @@
 .hero-title {
   font-size: 72px;
   line-height: 1.1;
-  color: var(--deep-rose);
+  color: var(--deep-mauve);
   margin-bottom: 20px;
-  background: linear-gradient(135deg, var(--deep-rose) 0%, var(--rose-gold) 100%);
+  background: linear-gradient(135deg, var(--deep-mauve) 0%, var(--soft-mauve) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
