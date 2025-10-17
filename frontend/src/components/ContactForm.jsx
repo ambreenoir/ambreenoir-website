@@ -28,7 +28,7 @@ const ContactForm = () => {
     setTimeout(() => {
       toast({
         title: "Message Sent!",
-        description: "Your booking inquiry has been received. I'll connect with you soon.",
+        description: "Your inquiry has been received. I'll be in touch soon.",
       });
       setFormData({ name: '', email: '', service: '', message: '' });
       setIsSubmitting(false);
