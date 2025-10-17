@@ -37,8 +37,8 @@
 
 .floating-sparkle {
   position: absolute;
-  color: var(--rose-gold);
-  opacity: 0.3;
+  color: var(--warm-gold);
+  opacity: 0.15;
   animation: float 6s ease-in-out infinite;
 }
 
