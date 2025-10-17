@@ -219,10 +219,10 @@
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
-  border: 3px solid var(--blush-pink);
+  border: 3px solid var(--blush-rose);
   box-shadow: 0 20px 60px var(--shadow-medium),
-              inset 0 0 40px rgba(255, 255, 255, 0.3);
-  background: white;
+              inset 0 0 40px rgba(232, 221, 209, 0.2);
+  background: var(--champagne);
 }
 
 .hero-image {
