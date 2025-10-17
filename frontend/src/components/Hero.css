@@ -240,8 +240,9 @@
   transform: translateX(-50%);
   width: 2px;
   height: 60px;
-  background: linear-gradient(to bottom, transparent, var(--rose-gold));
+  background: linear-gradient(to bottom, transparent, var(--warm-gold));
   animation: scrollPulse 2s ease-in-out infinite;
+  opacity: 0.6;
 }
 
 .scroll-line {
@@ -250,7 +251,7 @@
   left: 0;
   width: 100%;
   height: 30%;
-  background: var(--candlelit-gold);
+  background: var(--muted-gold);
   animation: scrollMove 2s ease-in-out infinite;
 }
 
