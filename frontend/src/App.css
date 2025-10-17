@@ -17,17 +17,18 @@ body {
 }
 
 :root {
-  --rose-gold: #d4a574;
-  --blush-pink: #f4c9c6;
-  --soft-blush: #fce8e6;
-  --ivory: #fffef7;
-  --candlelit-gold: #e8c68f;
-  --warm-taupe: #c9b5a0;
-  --deep-rose: #9d6b6b;
-  --text-primary: #4a3f3a;
-  --text-secondary: #8b7d77;
-  --shadow-soft: rgba(212, 165, 116, 0.15);
-  --shadow-medium: rgba(212, 165, 116, 0.25);
+  --warm-gold: #c9a882;
+  --blush-rose: #d4b5a8;
+  --soft-mauve: #c4a89f;
+  --champagne: #e8ddd1;
+  --muted-gold: #d4af7a;
+  --warm-taupe: #b8a594;
+  --deep-mauve: #8c6f6a;
+  --text-primary: #5a4d45;
+  --text-secondary: #9d8b7f;
+  --shadow-soft: rgba(201, 168, 130, 0.12);
+  --shadow-medium: rgba(201, 168, 130, 0.18);
+  --candle-glow: rgba(212, 175, 122, 0.15);
 }
 
 .serif-heading {
