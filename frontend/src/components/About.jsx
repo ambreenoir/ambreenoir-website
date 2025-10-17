@@ -27,26 +27,26 @@ const About = () => {
           </div>
           
           <h2 className="section-title serif-heading">
-            Your Guide to Inner Peace & Divine Alignment
+            A Guide to Inner Balance & Clarity
           </h2>
 
           <div className="about-text sans-body">
             <p>
-              I am <strong>AmbreéNoir</strong>, an ordained prophetess and empath dedicated to 
-              helping souls reconnect with their inner peace, awaken divine confidence, 
-              and align with their true spiritual energy.
+              I'm <strong>AmbreéNoir</strong>, an intuitive guide and energy reader here to 
+              help you reconnect with your inner peace, build confidence from within, 
+              and find balance in your energy.
             </p>
 
             <p>
-              Through intuitive readings, energy alignment, and prophetic guidance, 
-              I create a sacred space where healing begins. My gift is to see beyond the 
-              surface—to illuminate the path your soul is calling you to walk.
+              Through gentle readings and energy work, I create a calm space where healing 
+              can begin. My gift is seeing what's beneath the surface—helping you understand 
+              the path that feels right for you.
             </p>
 
             <p>
-              Whether you seek clarity in love, purpose in your journey, or healing from 
-              past wounds, I am here to channel divine wisdom and feminine power that 
-              will transform your life.
+              Whether you're seeking clarity in relationships, direction in your life, or 
+              healing from the past, I'm here to offer intuitive guidance and support that 
+              feels personal and empowering.
             </p>
           </div>
 
