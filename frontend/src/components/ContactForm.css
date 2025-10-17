@@ -94,7 +94,7 @@
 .form-submit {
   width: 100%;
   padding: 18px;
-  background: linear-gradient(135deg, var(--rose-gold), var(--candlelit-gold));
+  background: linear-gradient(135deg, var(--warm-gold), var(--muted-gold));
   color: white;
   border: none;
   border-radius: 50px;
@@ -106,12 +106,12 @@
   gap: 10px;
   cursor: pointer;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  box-shadow: 0 6px 25px rgba(212, 165, 116, 0.3);
+  box-shadow: 0 6px 25px rgba(201, 168, 130, 0.25);
 }
 
 .form-submit:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 10px 35px rgba(212, 165, 116, 0.4);
+  box-shadow: 0 10px 35px rgba(201, 168, 130, 0.35);
 }
 
 .form-submit:disabled {
