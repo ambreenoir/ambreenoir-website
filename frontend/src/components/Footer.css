@@ -68,7 +68,8 @@
 .footer-heading {
   font-size: 20px;
   margin-bottom: 20px;
-  color: var(--candlelit-gold);
+  color: var(--muted-gold);
+  opacity: 0.95;
 }
 
 .footer-menu {
