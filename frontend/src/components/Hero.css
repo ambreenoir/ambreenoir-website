@@ -161,7 +161,7 @@
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--rose-gold) 0%, var(--candlelit-gold) 100%);
+  background: linear-gradient(135deg, var(--warm-gold) 0%, var(--muted-gold) 100%);
   color: white;
   box-shadow: 0 4px 20px var(--shadow-soft);
 }
@@ -172,16 +172,16 @@
 }
 
 .btn-secondary {
-  background: white;
-  color: var(--rose-gold);
-  border: 2px solid var(--blush-pink);
-  box-shadow: 0 4px 15px rgba(244, 201, 198, 0.2);
+  background: rgba(232, 221, 209, 0.9);
+  color: var(--warm-gold);
+  border: 2px solid var(--blush-rose);
+  box-shadow: 0 4px 15px rgba(212, 181, 168, 0.15);
 }
 
 .btn-secondary:hover {
   transform: translateY(-2px);
-  background: var(--soft-blush);
-  box-shadow: 0 8px 25px rgba(244, 201, 198, 0.3);
+  background: var(--champagne);
+  box-shadow: 0 8px 25px rgba(212, 181, 168, 0.25);
 }
 
 /* Hero Image */
