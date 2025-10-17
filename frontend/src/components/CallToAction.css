@@ -56,12 +56,13 @@
   justify-content: center;
   width: 70px;
   height: 70px;
-  background: linear-gradient(135deg, var(--rose-gold), var(--candlelit-gold));
+  background: linear-gradient(135deg, var(--warm-gold), var(--muted-gold));
   border-radius: 50%;
   color: white;
   margin-bottom: 32px;
-  box-shadow: 0 10px 35px rgba(212, 165, 116, 0.4);
+  box-shadow: 0 10px 35px rgba(201, 168, 130, 0.3);
   animation: sparkleFloat 3s ease-in-out infinite;
+  opacity: 0.95;
 }
 
 @keyframes sparkleFloat {
