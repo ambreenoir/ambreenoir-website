@@ -49,9 +49,10 @@
 .footer-tagline {
   font-size: 15px;
   font-weight: 500;
-  color: var(--candlelit-gold);
+  color: var(--muted-gold);
   margin-bottom: 16px;
   font-style: italic;
+  opacity: 0.95;
 }
 
 .footer-description {
