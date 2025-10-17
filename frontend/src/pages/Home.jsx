@@ -5,6 +5,7 @@ import Services from '../components/Services';
 import CallToAction from '../components/CallToAction';
 import ContactForm from '../components/ContactForm';
 import Footer from '../components/Footer';
+import RoomBackground from '../components/RoomBackground';
 import './Home.css';
 
 const Home = () => {
