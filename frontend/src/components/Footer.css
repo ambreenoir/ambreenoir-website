@@ -178,14 +178,16 @@
 }
 
 .footer-website a {
-  color: var(--candlelit-gold);
+  color: var(--muted-gold);
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
+  opacity: 0.95;
 }
 
 .footer-website a:hover {
   color: white;
+  opacity: 1;
 }
 
 /* Responsive */
