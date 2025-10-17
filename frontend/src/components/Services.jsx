@@ -5,49 +5,49 @@ import './Services.css';
 const servicesData = [
   {
     id: 1,
-    title: 'Energy Alignment Reading',
+    title: 'Energy Balance Reading',
     price: '$45',
-    description: 'Realign your spiritual energy and remove blockages preventing your flow.',
+    description: 'Reconnect with your energy flow and release what's holding you back.',
     icon: Sparkles,
     color: 'rose'
   },
   {
     id: 2,
-    title: 'Prophetic Word of Guidance',
+    title: 'Intuitive Guidance Session',
     price: '$55',
-    description: 'Receive divine messages and prophetic insight for your life path.',
+    description: 'Receive clear insight and direction for your personal journey.',
     icon: Eye,
     color: 'gold'
   },
   {
     id: 3,
-    title: 'Aura & Chakra Illumination',
+    title: 'Aura & Energy Reading',
     price: '$65',
-    description: 'Discover your aura colors and balance your chakra centers for harmony.',
+    description: 'Understand your energy and find balance within yourself.',
     icon: Heart,
     color: 'blush'
   },
   {
     id: 4,
-    title: 'Divine Feminine Activation',
+    title: 'Confidence & Empowerment',
     price: '$75',
-    description: 'Awaken your sacred feminine power and step into your divine confidence.',
+    description: 'Step into your power and embrace who you're meant to be.',
     icon: Flame,
     color: 'rose'
   },
   {
     id: 5,
-    title: 'Twin Flame Reading',
+    title: 'Relationship Clarity',
     price: '$65',
-    description: 'Gain clarity on your twin flame journey and soul connection.',
+    description: 'Gain understanding about your connections and soul bonds.',
     icon: Users,
     color: 'gold'
   },
   {
     id: 6,
-    title: 'Candle Energy Session',
+    title: 'Intention Setting Session',
     price: '$50',
-    description: 'Manifestation through sacred candle work and energy infusion.',
+    description: 'Focused energy work to manifest your goals and desires.',
     icon: Candle,
     color: 'blush'
   }
