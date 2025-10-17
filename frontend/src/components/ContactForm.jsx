@@ -99,13 +99,13 @@ const ContactForm = () => {
               className="form-select"
               required
             >
-              <option value="">Choose a divine offering...</option>
-              <option value="Energy Alignment Reading">Energy Alignment Reading - $45</option>
-              <option value="Prophetic Word of Guidance">Prophetic Word of Guidance - $55</option>
-              <option value="Aura & Chakra Illumination">Aura & Chakra Illumination - $65</option>
-              <option value="Divine Feminine Activation">Divine Feminine Activation - $75</option>
-              <option value="Twin Flame Reading">Twin Flame Reading - $65</option>
-              <option value="Candle Energy Session">Candle Energy Session - $50</option>
+              <option value="">Choose a session...</option>
+              <option value="Energy Balance Reading">Energy Balance Reading - $45</option>
+              <option value="Intuitive Guidance Session">Intuitive Guidance Session - $55</option>
+              <option value="Aura & Energy Reading">Aura & Energy Reading - $65</option>
+              <option value="Confidence & Empowerment">Confidence & Empowerment - $75</option>
+              <option value="Relationship Clarity">Relationship Clarity - $65</option>
+              <option value="Intention Setting Session">Intention Setting Session - $50</option>
             </select>
           </div>
 
