@@ -98,18 +98,19 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--rose-gold);
-  font-size: 14px;
+  color: var(--warm-gold);
+  font-size: 13px;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
   margin-bottom: 16px;
+  opacity: 0.9;
 }
 
 .section-title {
   font-size: 48px;
   line-height: 1.2;
-  color: var(--deep-rose);
+  color: var(--deep-mauve);
   margin-bottom: 32px;
 }
 
