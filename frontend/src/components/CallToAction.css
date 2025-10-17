@@ -8,16 +8,24 @@
   max-width: 900px;
   margin: 0 auto;
   position: relative;
-  background: linear-gradient(135deg, 
-    rgba(201, 168, 130, 0.12) 0%, 
-    rgba(212, 175, 122, 0.15) 50%,
-    rgba(212, 181, 168, 0.12) 100%
-  );
+  background: 
+    /* Inner candlelight glow */
+    radial-gradient(ellipse at 50% 30%, rgba(255, 210, 130, 0.18) 0%, transparent 50%),
+    radial-gradient(circle at 30% 70%, rgba(245, 195, 115, 0.12) 0%, transparent 40%),
+    /* Soft base */
+    linear-gradient(135deg, 
+      rgba(215, 200, 185, 0.85) 0%, 
+      rgba(225, 210, 195, 0.9) 50%,
+      rgba(215, 200, 185, 0.85) 100%
+    );
   border-radius: 40px;
   padding: 80px 60px;
-  box-shadow: 0 25px 70px rgba(201, 168, 130, 0.15);
+  box-shadow: 
+    0 25px 70px rgba(80, 60, 50, 0.25),
+    0 0 60px rgba(245, 190, 115, 0.15),
+    inset 0 2px 0 rgba(255, 220, 180, 0.4);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(232, 221, 209, 0.5);
+  border: 1px solid rgba(240, 220, 200, 0.6);
 }
 
 .cta-glow-bg {
@@ -25,10 +33,11 @@
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 80%;
-  height: 80%;
-  background: radial-gradient(circle, rgba(212, 181, 168, 0.25) 0%, transparent 70%);
-  filter: blur(60px);
+  width: 90%;
+  height: 90%;
+  background: 
+    radial-gradient(ellipse, rgba(255, 200, 120, 0.35) 0%, rgba(245, 185, 105, 0.2) 40%, transparent 70%);
+  filter: blur(70px);
   pointer-events: none;
   animation: ctaPulse 4s ease-in-out infinite;
 }
