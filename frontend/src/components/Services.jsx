@@ -60,14 +60,14 @@ const Services = () => {
         <div className="services-header">
           <div className="section-label sans-body">
             <Sparkles size={16} />
-            Divine Offerings
+            My Services
           </div>
           <h2 className="section-title serif-heading">
-            Sacred Services for Your Spiritual Journey
+            Sessions for Your Personal Journey
           </h2>
           <p className="services-subtitle sans-body">
-            Each session is a personalized experience designed to bring clarity, 
-            healing, and divine alignment to your life.
+            Each session is tailored to you—designed to bring clarity, 
+            healing, and balance to your life.
           </p>
         </div>
 
