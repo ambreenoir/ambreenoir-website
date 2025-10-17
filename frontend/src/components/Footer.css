@@ -159,9 +159,10 @@
 }
 
 .heart-icon {
-  color: var(--blush-pink);
+  color: var(--blush-rose);
   display: inline-flex;
   animation: heartbeat 1.5s ease-in-out infinite;
+  opacity: 0.85;
 }
 
 @keyframes heartbeat {
