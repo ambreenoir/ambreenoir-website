@@ -13,7 +13,48 @@ body {
 
 .App {
   min-height: 100vh;
-  background: linear-gradient(135deg, #fef9f6 0%, #fdf5f0 50%, #fcf1eb 100%);
+  background: linear-gradient(135deg, #e8ddd1 0%, #ddd2c4 50%, #d4c7b8 100%);
+  position: relative;
+}
+
+/* Candlelight flickering effect */
+@keyframes candleFlicker {
+  0%, 100% {
+    opacity: 0.08;
+    transform: scale(1);
+  }
+  25% {
+    opacity: 0.12;
+    transform: scale(1.02);
+  }
+  50% {
+    opacity: 0.06;
+    transform: scale(0.98);
+  }
+  75% {
+    opacity: 0.10;
+    transform: scale(1.01);
+  }
+}
+
+.App::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(212, 175, 122, 0.12) 0%, transparent 40%),
+              radial-gradient(circle at 80% 60%, rgba(201, 168, 130, 0.10) 0%, transparent 40%),
+              radial-gradient(circle at 50% 80%, rgba(212, 175, 122, 0.08) 0%, transparent 35%);
+  pointer-events: none;
+  animation: candleFlicker 6s ease-in-out infinite;
+  z-index: 1;
+}
+
+.App > * {
+  position: relative;
+  z-index: 2;
 }
 
 :root {
