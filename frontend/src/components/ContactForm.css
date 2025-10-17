@@ -122,7 +122,9 @@
 .form-textarea:focus {
   outline: none;
   border-color: var(--warm-gold);
-  box-shadow: 0 0 0 3px rgba(201, 168, 130, 0.1);
+  box-shadow: 
+    0 0 0 3px rgba(245, 190, 115, 0.15),
+    0 0 20px rgba(255, 200, 120, 0.1);
 }
 
 .form-input::placeholder,
